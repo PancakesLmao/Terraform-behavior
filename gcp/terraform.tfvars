@@ -10,4 +10,4 @@ boot_disk_size   = 26
 boot_disk_type   = "pd-standard"
 second_disk_name = "my-vm-second-disk"
 second_disk_size = 24
-second_disk_type = "pd-standard"
+second_disk_type = "pd-balanced"
