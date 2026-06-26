@@ -1,0 +1,13 @@
+project_id       = "playground-s-11-c8d93eac"
+region           = "us-central1"
+zone             = "us-central1-a"
+vpc_name         = "lab-vpc"
+subnet_name      = "lab-subnet"
+subnet_cidr      = "10.0.0.0/24"
+vm_name          = "my-vm"
+machine_type     = "e2-small"
+boot_disk_size   = 20
+boot_disk_type   = "pd-standard"
+second_disk_name = "my-vm-second-disk"
+second_disk_size = 20
+second_disk_type = "pd-standard"

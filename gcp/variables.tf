@@ -1,0 +1,13 @@
+variable "project_id" {}
+variable "region" {}
+variable "zone" {}
+variable "vpc_name" {}
+variable "subnet_name" {}
+variable "subnet_cidr" {}
+variable "vm_name" {}
+variable "machine_type" {}
+variable "boot_disk_size" {}
+variable "boot_disk_type" {}
+variable "second_disk_name" {}
+variable "second_disk_size" {}
+variable "second_disk_type" {}
