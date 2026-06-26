@@ -1,6 +1,6 @@
 project_id       = "playground-s-11-c8d93eac"
 region           = "us-central1"
-zone             = "us-central1-a"
+zone             = "us-central1-b"
 vpc_name         = "lab-vpc"
 subnet_name      = "lab-subnet"
 subnet_cidr      = "10.0.0.0/24"
