@@ -23,3 +23,30 @@ resource "google_compute_instance" "vm" {
     access_config {}
   }
 }
+
+resource "google_compute_instance" "unplanned_vm" {
+  name         = "unplanned-vm"
+  machine_type = "e2-medium"
+  zone         = "us-central1-a"
+  allow_stopping_for_update = true
+  tags                      = ["http-server", "https-server"]
+  key_revocation_action_type = "NONE"
+
+  boot_disk {
+    initialize_params {
+      image = "debian-cloud/debian-13"
+      size  = 56
+      type  = "pd-balanced"
+    }
+  }
+
+  network_interface {
+    network    = google_compute_network.vpc.id
+    subnetwork = google_compute_subnetwork.subnet.id
+
+    access_config {
+      network_tier = "STANDARD"
+    }
+  }
+}
+

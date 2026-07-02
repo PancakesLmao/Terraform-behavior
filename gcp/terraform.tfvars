@@ -1,4 +1,4 @@
-project_id       = "playground-s-11-c8d93eac"
+project_id       = "playground-s-11-63267927"
 region           = "us-central1"
 zone             = "us-central1-b"
 vpc_name         = "lab-vpc"
