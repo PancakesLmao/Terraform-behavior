@@ -9,5 +9,5 @@ boot_disk_size       = 55
 boot_disk_type       = "StandardSSD_LRS"
 data_disk_name       = "my-vm-second-disk"
 data_disk_size       = 55
-data_disk_type       = "Premium_LRS"
+data_disk_type       = "Premium_ZRS"
 
