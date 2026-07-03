@@ -6,8 +6,8 @@ subnet_cidr          = "10.0.0.0/24"
 vm_name              = "my-renamevm"
 vm_size              = "Standard_B2ms"
 boot_disk_size       = 55
-boot_disk_type       = "Premium_LRS"
+boot_disk_type       = "StandardSSD_LRS"
 data_disk_name       = "my-vm-second-disk"
 data_disk_size       = 55
-data_disk_type       = "StandardSSD_LRS"
+data_disk_type       = "Premium_LRS"
 
